@@ -4,7 +4,7 @@ Informatics Engineering student focusing on **Full-Stack Web Development** and *
 
 ---
 
-#### Currently Building
+#### Project Upcoming and Done
 * **Lumpia Beef Obami Delima** — Web-based order and operations management system built with Vue.js and custom UI components.
 * **RAG & Text Mining Workflows** — Exploring retrieval-augmented generation and graph databases using Python and Neo4j.
 
